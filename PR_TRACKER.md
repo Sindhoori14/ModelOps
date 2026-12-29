@@ -65,4 +65,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 60 | `test/experiment-evaluation-suite` | Experiment tracking and evaluation test suite | pending | in_progress |
 | 61 | `feat/model-registry` | Model registry API and model registration | [#61](https://github.com/Sindhoori14/ModelOps/pull/61) | merged |
 | 62 | `feat/model-versioning` | Model version lifecycle helper | [#62](https://github.com/Sindhoori14/ModelOps/pull/62) | merged |
-| 63 | `feat/model-lineage` | Model lineage graph builder | pending | in_progress |
+| 63 | `feat/model-lineage` | Model lineage graph builder | [#63](https://github.com/Sindhoori14/ModelOps/pull/63) | merged |
+| 64 | `feat/model-stage-management` | Model stage transition rules | pending | in_progress |
