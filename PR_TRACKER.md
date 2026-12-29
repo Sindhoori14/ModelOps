@@ -27,4 +27,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 22 | `feat/dataset-validation` | Dataset validation rules and sample datasets | [#22](https://github.com/Sindhoori14/ModelOps/pull/22) | merged |
 | 23 | `feat/dataset-metadata` | Metadata extraction helpers and column typing | [#23](https://github.com/Sindhoori14/ModelOps/pull/23) | merged |
 | 24 | `feat/dataset-preview` | Dataset preview pagination helper | [#24](https://github.com/Sindhoori14/ModelOps/pull/24) | merged |
-| 25 | `feat/dataset-versioning` | Dataset version diffing helper | pending | in_progress |
+| 25 | `feat/dataset-versioning` | Dataset version diffing helper | [#25](https://github.com/Sindhoori14/ModelOps/pull/25) | merged |
+| 26 | `feat/dataset-search` | Dataset search query sanitizer | pending | in_progress |
