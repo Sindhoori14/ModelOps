@@ -101,4 +101,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 96 | `ci/frontend-pipeline` | GitHub Actions frontend CI workflow | [#96](https://github.com/Sindhoori14/ModelOps/pull/96) | merged |
 | 97 | `ci/postgres-integration-pipeline` | GitHub Actions PostgreSQL 16 migration CI | [#97](https://github.com/Sindhoori14/ModelOps/pull/97) | merged |
 | 98 | `chore/docker-production-setup` | Docker Compose, Dockerfiles, and Nginx config | [#98](https://github.com/Sindhoori14/ModelOps/pull/98) | merged |
-| 99 | `docs/production-deployment-guide` | Production deployment and operations guide | pending | in_progress |
+| 99 | `docs/production-deployment-guide` | Production deployment and operations guide | [#99](https://github.com/Sindhoori14/ModelOps/pull/99) | merged |
+| 100 | `release/modelops-v1` | ModelOps v1.0.0 release notes and full test run | pending | in_progress |
