@@ -1,0 +1,6 @@
+"""Default configurable monitoring alert thresholds."""
+
+DEFAULT_PSI_WARNING = 0.10
+DEFAULT_PSI_CRITICAL = 0.25
+DEFAULT_ERROR_RATE_THRESHOLD = 0.05
+DEFAULT_P95_LATENCY_MS = 500.0
