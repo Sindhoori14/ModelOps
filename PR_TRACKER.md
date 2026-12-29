@@ -52,4 +52,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 47 | `feat/training-job-execution` | Celery worker entrypoint for async training jobs | [#47](https://github.com/Sindhoori14/ModelOps/pull/47) | merged |
 | 48 | `feat/training-status-tracking` | Explicit training status state machine constants | [#48](https://github.com/Sindhoori14/ModelOps/pull/48) | merged |
 | 49 | `feat/model-serialization` | SHA-256 verified internal model artifact persistence | [#49](https://github.com/Sindhoori14/ModelOps/pull/49) | merged |
-| 50 | `test/model-training-suite` | Real ML classification and regression training test suite | pending | in_progress |
+| 50 | `test/model-training-suite` | Real ML classification and regression training test suite | [#50](https://github.com/Sindhoori14/ModelOps/pull/50) | merged |
+| 51 | `feat/experiment-management` | Experiment documentation and query helpers | pending | in_progress |
