@@ -82,4 +82,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 77 | `feat/platform-analytics` | Frontend API client module | [#77](https://github.com/Sindhoori14/ModelOps/pull/77) | merged |
 | 78 | `feat/model-performance-visualization` | Actual vs predicted Recharts scatter component | [#78](https://github.com/Sindhoori14/ModelOps/pull/78) | merged |
 | 79 | `feat/csv-report-export` | CSV formula-injection safe sanitizer helper | [#79](https://github.com/Sindhoori14/ModelOps/pull/79) | merged |
-| 80 | `test/monitoring-analytics-suite` | Monitoring, PSI/KS drift, alerts, analytics, and export tests | pending | in_progress |
+| 80 | `test/monitoring-analytics-suite` | Monitoring, PSI/KS drift, alerts, analytics, and export tests | [#80](https://github.com/Sindhoori14/ModelOps/pull/80) | merged |
+| 81 | `feat/immutable-audit-logs` | Immutable audit log recorder and read API | pending | in_progress |
