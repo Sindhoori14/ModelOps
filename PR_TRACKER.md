@@ -54,4 +54,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 49 | `feat/model-serialization` | SHA-256 verified internal model artifact persistence | [#49](https://github.com/Sindhoori14/ModelOps/pull/49) | merged |
 | 50 | `test/model-training-suite` | Real ML classification and regression training test suite | [#50](https://github.com/Sindhoori14/ModelOps/pull/50) | merged |
 | 51 | `feat/experiment-management` | Experiment documentation and query helpers | [#51](https://github.com/Sindhoori14/ModelOps/pull/51) | merged |
-| 52 | `feat/experiment-parameters` | Experiment parameter diff helper | pending | in_progress |
+| 52 | `feat/experiment-parameters` | Experiment parameter diff helper | [#52](https://github.com/Sindhoori14/ModelOps/pull/52) | merged |
+| 53 | `feat/experiment-metrics` | Best-experiment ranking helper by metric | pending | in_progress |
