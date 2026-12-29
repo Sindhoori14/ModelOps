@@ -99,4 +99,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 94 | `test/playwright-e2e-suite` | Playwright E2E workflow spec scaffold | [#94](https://github.com/Sindhoori14/ModelOps/pull/94) | merged |
 | 95 | `ci/backend-pipeline` | GitHub Actions backend CI workflow | [#95](https://github.com/Sindhoori14/ModelOps/pull/95) | merged |
 | 96 | `ci/frontend-pipeline` | GitHub Actions frontend CI workflow | [#96](https://github.com/Sindhoori14/ModelOps/pull/96) | merged |
-| 97 | `ci/postgres-integration-pipeline` | GitHub Actions PostgreSQL 16 migration CI | pending | in_progress |
+| 97 | `ci/postgres-integration-pipeline` | GitHub Actions PostgreSQL 16 migration CI | [#97](https://github.com/Sindhoori14/ModelOps/pull/97) | merged |
+| 98 | `chore/docker-production-setup` | Docker Compose, Dockerfiles, and Nginx config | pending | in_progress |
