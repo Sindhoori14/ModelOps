@@ -26,4 +26,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 21 | `feat/dataset-upload` | CSV upload API and safe local storage backend | [#21](https://github.com/Sindhoori14/ModelOps/pull/21) | merged |
 | 22 | `feat/dataset-validation` | Dataset validation rules and sample datasets | [#22](https://github.com/Sindhoori14/ModelOps/pull/22) | merged |
 | 23 | `feat/dataset-metadata` | Metadata extraction helpers and column typing | [#23](https://github.com/Sindhoori14/ModelOps/pull/23) | merged |
-| 24 | `feat/dataset-preview` | Dataset preview pagination helper | pending | in_progress |
+| 24 | `feat/dataset-preview` | Dataset preview pagination helper | [#24](https://github.com/Sindhoori14/ModelOps/pull/24) | merged |
+| 25 | `feat/dataset-versioning` | Dataset version diffing helper | pending | in_progress |
