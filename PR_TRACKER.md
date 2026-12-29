@@ -77,4 +77,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 72 | `feat/latency-monitoring` | Latency percentile calculation helper | [#72](https://github.com/Sindhoori14/ModelOps/pull/72) | merged |
 | 73 | `feat/data-drift-detection` | Model monitoring methodology documentation | [#73](https://github.com/Sindhoori14/ModelOps/pull/73) | merged |
 | 74 | `feat/monitoring-history` | Monitoring time-series helper | [#74](https://github.com/Sindhoori14/ModelOps/pull/74) | merged |
-| 75 | `feat/monitoring-alerts` | Configurable alert threshold helper | pending | in_progress |
+| 75 | `feat/monitoring-alerts` | Configurable alert threshold helper | [#75](https://github.com/Sindhoori14/ModelOps/pull/75) | merged |
+| 76 | `feat/model-monitoring-dashboard` | Reusable KPI card component for dashboards | pending | in_progress |
