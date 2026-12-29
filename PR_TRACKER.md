@@ -61,4 +61,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 56 | `feat/classification-evaluation` | Safe classification metrics computation helper | [#56](https://github.com/Sindhoori14/ModelOps/pull/56) | merged |
 | 57 | `feat/regression-evaluation` | Safe regression evaluation metrics helper | [#57](https://github.com/Sindhoori14/ModelOps/pull/57) | merged |
 | 58 | `feat/confusion-matrix-visualization` | Confusion matrix React component | [#58](https://github.com/Sindhoori14/ModelOps/pull/58) | merged |
-| 59 | `feat/feature-importance-analysis` | Feature importance Recharts bar chart component | pending | in_progress |
+| 59 | `feat/feature-importance-analysis` | Feature importance Recharts bar chart component | [#59](https://github.com/Sindhoori14/ModelOps/pull/59) | merged |
+| 60 | `test/experiment-evaluation-suite` | Experiment tracking and evaluation test suite | pending | in_progress |
