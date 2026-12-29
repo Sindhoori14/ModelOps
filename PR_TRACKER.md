@@ -95,4 +95,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 90 | `docs/security-review` | Comprehensive security review document | [#90](https://github.com/Sindhoori14/ModelOps/pull/90) | merged |
 | 91 | `feat/frontend-responsive-design` | Responsive sidebar shell and routed views | [#91](https://github.com/Sindhoori14/ModelOps/pull/91) | merged |
 | 92 | `feat/frontend-accessibility` | Skip-to-content link and focus styles | [#92](https://github.com/Sindhoori14/ModelOps/pull/92) | merged |
-| 93 | `test/frontend-component-suite` | Frontend Vitest component tests | pending | in_progress |
+| 93 | `test/frontend-component-suite` | Frontend Vitest component tests | [#93](https://github.com/Sindhoori14/ModelOps/pull/93) | merged |
+| 94 | `test/playwright-e2e-suite` | Playwright E2E workflow spec scaffold | pending | in_progress |
