@@ -97,4 +97,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 92 | `feat/frontend-accessibility` | Skip-to-content link and focus styles | [#92](https://github.com/Sindhoori14/ModelOps/pull/92) | merged |
 | 93 | `test/frontend-component-suite` | Frontend Vitest component tests | [#93](https://github.com/Sindhoori14/ModelOps/pull/93) | merged |
 | 94 | `test/playwright-e2e-suite` | Playwright E2E workflow spec scaffold | [#94](https://github.com/Sindhoori14/ModelOps/pull/94) | merged |
-| 95 | `ci/backend-pipeline` | GitHub Actions backend CI workflow | pending | in_progress |
+| 95 | `ci/backend-pipeline` | GitHub Actions backend CI workflow | [#95](https://github.com/Sindhoori14/ModelOps/pull/95) | merged |
+| 96 | `ci/frontend-pipeline` | GitHub Actions frontend CI workflow | pending | in_progress |
