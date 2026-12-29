@@ -64,4 +64,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 59 | `feat/feature-importance-analysis` | Feature importance Recharts bar chart component | [#59](https://github.com/Sindhoori14/ModelOps/pull/59) | merged |
 | 60 | `test/experiment-evaluation-suite` | Experiment tracking and evaluation test suite | pending | in_progress |
 | 61 | `feat/model-registry` | Model registry API and model registration | [#61](https://github.com/Sindhoori14/ModelOps/pull/61) | merged |
-| 62 | `feat/model-versioning` | Model version lifecycle helper | pending | in_progress |
+| 62 | `feat/model-versioning` | Model version lifecycle helper | [#62](https://github.com/Sindhoori14/ModelOps/pull/62) | merged |
+| 63 | `feat/model-lineage` | Model lineage graph builder | pending | in_progress |
