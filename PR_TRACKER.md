@@ -10,3 +10,4 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 4 | `feat/database-foundation` | SQLAlchemy 2.0 base, session, and normalized ORM models | [#4](https://github.com/Sindhoori14/ModelOps/pull/4) | merged |
 | 5 | `feat/database-migrations` | Alembic migration configuration and initial schema | [#5](https://github.com/Sindhoori14/ModelOps/pull/5) | merged |
 | 6 | `feat/config-management` | Pydantic Settings environment configuration | [#6](https://github.com/Sindhoori14/ModelOps/pull/6) | merged |
+| 7 | `feat/structured-logging` | Structured JSON logging and X-Request-ID middleware | [#7](https://github.com/Sindhoori14/ModelOps/pull/7) | merged |

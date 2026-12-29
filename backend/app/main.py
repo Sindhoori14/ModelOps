@@ -5,6 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.v1 import api_router
 from app.core.config import settings
+from app.core.errors import register_exception_handlers
 from app.core.logging import RequestIDMiddleware, configure_logging
 
 
@@ -21,6 +22,7 @@ def create_app() -> FastAPI:
         openapi_url="/openapi.json",
     )
 
+    register_exception_handlers(app)
     app.add_middleware(RequestIDMiddleware)
     app.add_middleware(
         CORSMiddleware,
