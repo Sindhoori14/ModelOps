@@ -72,4 +72,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 67 | `feat/model-loading-service` | Model loader cache invalidation helper | [#67](https://github.com/Sindhoori14/ModelOps/pull/67) | merged |
 | 68 | `feat/prediction-api` | Batch prediction formatting helper | [#68](https://github.com/Sindhoori14/ModelOps/pull/68) | merged |
 | 69 | `feat/prediction-validation` | Strict prediction input schema validator | [#69](https://github.com/Sindhoori14/ModelOps/pull/69) | merged |
-| 70 | `test/registry-deployment-suite` | End-to-end registry, stage, deploy, and real prediction tests | pending | in_progress |
+| 70 | `test/registry-deployment-suite` | End-to-end registry, stage, deploy, and real prediction tests | [#70](https://github.com/Sindhoori14/ModelOps/pull/70) | merged |
+| 71 | `feat/prediction-logging` | Monitoring router, analytics, and PSI/KS drift service | pending | in_progress |
