@@ -68,4 +68,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 63 | `feat/model-lineage` | Model lineage graph builder | [#63](https://github.com/Sindhoori14/ModelOps/pull/63) | merged |
 | 64 | `feat/model-stage-management` | Model stage transition rules | [#64](https://github.com/Sindhoori14/ModelOps/pull/64) | merged |
 | 65 | `feat/model-comparison` | Registered model comparison helper | [#65](https://github.com/Sindhoori14/ModelOps/pull/65) | merged |
-| 66 | `feat/deployment-management` | Deployment status constants and validation | pending | in_progress |
+| 66 | `feat/deployment-management` | Deployment status constants and validation | [#66](https://github.com/Sindhoori14/ModelOps/pull/66) | merged |
+| 67 | `feat/model-loading-service` | Model loader cache invalidation helper | pending | in_progress |
