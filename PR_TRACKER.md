@@ -74,4 +74,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 69 | `feat/prediction-validation` | Strict prediction input schema validator | [#69](https://github.com/Sindhoori14/ModelOps/pull/69) | merged |
 | 70 | `test/registry-deployment-suite` | End-to-end registry, stage, deploy, and real prediction tests | [#70](https://github.com/Sindhoori14/ModelOps/pull/70) | merged |
 | 71 | `feat/prediction-logging` | Monitoring router, analytics, and PSI/KS drift service | [#71](https://github.com/Sindhoori14/ModelOps/pull/71) | merged |
-| 72 | `feat/latency-monitoring` | Latency percentile calculation helper | pending | in_progress |
+| 72 | `feat/latency-monitoring` | Latency percentile calculation helper | [#72](https://github.com/Sindhoori14/ModelOps/pull/72) | merged |
+| 73 | `feat/data-drift-detection` | Model monitoring methodology documentation | pending | in_progress |
