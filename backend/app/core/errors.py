@@ -2,9 +2,10 @@
 
 import logging
 
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
+from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from app.core.logging import request_id_ctx
 
@@ -63,8 +64,8 @@ def register_exception_handlers(app: FastAPI) -> None:
             content=_error_payload(exc.code, exc.message),
         )
 
-    @app.exception_handler(HTTPException)
-    async def handle_http_exception(_: Request, exc: HTTPException) -> JSONResponse:
+    @app.exception_handler(StarletteHTTPException)
+    async def handle_http_exception(_: Request, exc: StarletteHTTPException) -> JSONResponse:
         return JSONResponse(
             status_code=exc.status_code,
             content=_error_payload(f"HTTP_{exc.status_code}", str(exc.detail)),

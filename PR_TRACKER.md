@@ -11,3 +11,4 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 5 | `feat/database-migrations` | Alembic migration configuration and initial schema | [#5](https://github.com/Sindhoori14/ModelOps/pull/5) | merged |
 | 6 | `feat/config-management` | Pydantic Settings environment configuration | [#6](https://github.com/Sindhoori14/ModelOps/pull/6) | merged |
 | 7 | `feat/structured-logging` | Structured JSON logging and X-Request-ID middleware | [#7](https://github.com/Sindhoori14/ModelOps/pull/7) | merged |
+| 8 | `feat/api-error-handling` | Consistent API error schema and exception handlers | [#8](https://github.com/Sindhoori14/ModelOps/pull/8) | merged |
