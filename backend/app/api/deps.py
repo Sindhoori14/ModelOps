@@ -50,3 +50,32 @@ def get_current_org_id(
     if not membership:
         raise ForbiddenError("User does not belong to any organization")
     return membership.organization_id
+
+
+def require_roles(*allowed_roles: str):
+    """Dependency factory enforcing RBAC role checks."""
+
+    def _checker(current_user: User = Depends(get_current_user)) -> User:
+        if current_user.is_superuser:
+            return current_user
+        if current_user.role not in allowed_roles:
+            raise ForbiddenError(
+                f"Role '{current_user.role}' is not authorized. Required: {', '.join(allowed_roles)}"
+            )
+        return current_user
+
+    return _checker
+
+
+def verify_org_membership(db: Session, user: User, organization_id: str) -> OrganizationMembership:
+    membership = (
+        db.query(OrganizationMembership)
+        .filter(
+            OrganizationMembership.user_id == user.id,
+            OrganizationMembership.organization_id == organization_id,
+        )
+        .first()
+    )
+    if not membership and not user.is_superuser:
+        raise ForbiddenError("Access denied: user does not belong to this organization")
+    return membership
