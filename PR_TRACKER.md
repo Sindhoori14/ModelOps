@@ -47,4 +47,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 42 | `feat/classification-training` | Real classification & regression ML training service + API | [#42](https://github.com/Sindhoori14/ModelOps/pull/42) | merged |
 | 43 | `feat/regression-training` | Regression metric diagnostics helper | [#43](https://github.com/Sindhoori14/ModelOps/pull/43) | merged |
 | 44 | `feat/train-test-splitting` | Stratified and deterministic train/test split helper | [#44](https://github.com/Sindhoori14/ModelOps/pull/44) | merged |
-| 45 | `feat/cross-validation` | Cross-validation fold bounds validator | pending | in_progress |
+| 45 | `feat/cross-validation` | Cross-validation fold bounds validator | [#45](https://github.com/Sindhoori14/ModelOps/pull/45) | merged |
+| 46 | `feat/hyperparameter-configuration` | Default hyperparameter schemas per algorithm | pending | in_progress |
