@@ -35,4 +35,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 30 | `test/dataset-management-suite` | Dataset management integration tests | [#30](https://github.com/Sindhoori14/ModelOps/pull/30) | merged |
 | 31 | `feat/data-type-detection` | Automatic column type detection and EDA service | [#31](https://github.com/Sindhoori14/ModelOps/pull/31) | merged |
 | 32 | `feat/duplicate-analysis` | Duplicate row analysis helper | [#32](https://github.com/Sindhoori14/ModelOps/pull/32) | merged |
-| 33 | `feat/numeric-distribution-analysis` | Numeric histogram and quantile helper | pending | in_progress |
+| 33 | `feat/numeric-distribution-analysis` | Numeric histogram and quantile helper | [#33](https://github.com/Sindhoori14/ModelOps/pull/33) | merged |
+| 34 | `feat/categorical-distribution-analysis` | Categorical cardinality and frequency analysis | pending | in_progress |
