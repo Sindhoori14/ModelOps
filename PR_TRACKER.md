@@ -33,4 +33,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 28 | `feat/dataset-statistics` | Summary statistics formatters for tabular columns | [#28](https://github.com/Sindhoori14/ModelOps/pull/28) | merged |
 | 29 | `feat/missing-value-analysis` | Missing value pattern and completeness analyzer | [#29](https://github.com/Sindhoori14/ModelOps/pull/29) | merged |
 | 30 | `test/dataset-management-suite` | Dataset management integration tests | [#30](https://github.com/Sindhoori14/ModelOps/pull/30) | merged |
-| 31 | `feat/data-type-detection` | Automatic column type detection and EDA service | pending | in_progress |
+| 31 | `feat/data-type-detection` | Automatic column type detection and EDA service | [#31](https://github.com/Sindhoori14/ModelOps/pull/31) | merged |
+| 32 | `feat/duplicate-analysis` | Duplicate row analysis helper | pending | in_progress |
