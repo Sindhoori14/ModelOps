@@ -18,4 +18,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 13 | `feat/jwt-authentication` | JWT access token issuance and auth dependency | [#13](https://github.com/Sindhoori14/ModelOps/pull/13) | merged |
 | 14 | `feat/refresh-token-rotation` | Refresh-token rotation with reuse detection and logout | [#14](https://github.com/Sindhoori14/ModelOps/pull/14) | merged |
 | 15 | `feat/password-reset` | Password reset workflow with token expiry | [#15](https://github.com/Sindhoori14/ModelOps/pull/15) | merged |
-| 16 | `feat/user-profile` | Authenticated user profile GET/PATCH endpoints | pending | in_progress |
+| 16 | `feat/user-profile` | Authenticated user profile GET/PATCH endpoints | [#16](https://github.com/Sindhoori14/ModelOps/pull/16) | merged |
+| 17 | `feat/organization-management` | Organization CRUD, member listing, and invitations | pending | in_progress |
