@@ -29,4 +29,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 24 | `feat/dataset-preview` | Dataset preview pagination helper | [#24](https://github.com/Sindhoori14/ModelOps/pull/24) | merged |
 | 25 | `feat/dataset-versioning` | Dataset version diffing helper | [#25](https://github.com/Sindhoori14/ModelOps/pull/25) | merged |
 | 26 | `feat/dataset-search` | Dataset search query sanitizer | [#26](https://github.com/Sindhoori14/ModelOps/pull/26) | merged |
-| 27 | `feat/dataset-filtering` | Dataset filtering and sorting specification | pending | in_progress |
+| 27 | `feat/dataset-filtering` | Dataset filtering and sorting specification | [#27](https://github.com/Sindhoori14/ModelOps/pull/27) | merged |
+| 28 | `feat/dataset-statistics` | Summary statistics formatters for tabular columns | pending | in_progress |
