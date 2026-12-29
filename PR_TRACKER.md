@@ -76,4 +76,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 71 | `feat/prediction-logging` | Monitoring router, analytics, and PSI/KS drift service | [#71](https://github.com/Sindhoori14/ModelOps/pull/71) | merged |
 | 72 | `feat/latency-monitoring` | Latency percentile calculation helper | [#72](https://github.com/Sindhoori14/ModelOps/pull/72) | merged |
 | 73 | `feat/data-drift-detection` | Model monitoring methodology documentation | [#73](https://github.com/Sindhoori14/ModelOps/pull/73) | merged |
-| 74 | `feat/monitoring-history` | Monitoring time-series helper | pending | in_progress |
+| 74 | `feat/monitoring-history` | Monitoring time-series helper | [#74](https://github.com/Sindhoori14/ModelOps/pull/74) | merged |
+| 75 | `feat/monitoring-alerts` | Configurable alert threshold helper | pending | in_progress |
