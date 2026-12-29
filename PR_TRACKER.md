@@ -51,4 +51,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 46 | `feat/hyperparameter-configuration` | Default hyperparameter schemas per algorithm | [#46](https://github.com/Sindhoori14/ModelOps/pull/46) | merged |
 | 47 | `feat/training-job-execution` | Celery worker entrypoint for async training jobs | [#47](https://github.com/Sindhoori14/ModelOps/pull/47) | merged |
 | 48 | `feat/training-status-tracking` | Explicit training status state machine constants | [#48](https://github.com/Sindhoori14/ModelOps/pull/48) | merged |
-| 49 | `feat/model-serialization` | SHA-256 verified internal model artifact persistence | pending | in_progress |
+| 49 | `feat/model-serialization` | SHA-256 verified internal model artifact persistence | [#49](https://github.com/Sindhoori14/ModelOps/pull/49) | merged |
+| 50 | `test/model-training-suite` | Real ML classification and regression training test suite | pending | in_progress |
