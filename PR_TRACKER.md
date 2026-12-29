@@ -15,4 +15,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 10 | `docs/architecture-and-roadmap` | Architecture and database design documentation | [#10](https://github.com/Sindhoori14/ModelOps/pull/10) | merged |
 | 11 | `feat/user-registration` | User registration with default org and workspace | [#11](https://github.com/Sindhoori14/ModelOps/pull/11) | merged |
 | 12 | `feat/user-login` | Secure login endpoint with bcrypt verification | [#12](https://github.com/Sindhoori14/ModelOps/pull/12) | merged |
-| 13 | `feat/jwt-authentication` | JWT access token issuance and auth dependency | pending | in_progress |
+| 13 | `feat/jwt-authentication` | JWT access token issuance and auth dependency | [#13](https://github.com/Sindhoori14/ModelOps/pull/13) | merged |
+| 14 | `feat/refresh-token-rotation` | Refresh-token rotation with reuse detection and logout | pending | in_progress |
