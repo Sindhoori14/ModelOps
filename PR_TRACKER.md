@@ -12,4 +12,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 6 | `feat/config-management` | Pydantic Settings environment configuration | [#6](https://github.com/Sindhoori14/ModelOps/pull/6) | merged |
 | 7 | `feat/structured-logging` | Structured JSON logging and X-Request-ID middleware | [#7](https://github.com/Sindhoori14/ModelOps/pull/7) | merged |
 | 8 | `feat/api-error-handling` | Consistent API error schema and exception handlers | [#8](https://github.com/Sindhoori14/ModelOps/pull/8) | merged |
-| 10 | `docs/architecture-and-roadmap` | Architecture and database design documentation | pending | in_progress |
+| 10 | `docs/architecture-and-roadmap` | Architecture and database design documentation | [#10](https://github.com/Sindhoori14/ModelOps/pull/10) | merged |
+| 11 | `feat/user-registration` | User registration with default org and workspace | pending | in_progress |
