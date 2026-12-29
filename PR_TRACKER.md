@@ -57,4 +57,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 52 | `feat/experiment-parameters` | Experiment parameter diff helper | [#52](https://github.com/Sindhoori14/ModelOps/pull/52) | merged |
 | 53 | `feat/experiment-metrics` | Best-experiment ranking helper by metric | [#53](https://github.com/Sindhoori14/ModelOps/pull/53) | merged |
 | 54 | `feat/experiment-artifacts` | Artifact metadata serializer helper | [#54](https://github.com/Sindhoori14/ModelOps/pull/54) | merged |
-| 55 | `feat/experiment-comparison` | Side-by-side experiment comparison table builder | pending | in_progress |
+| 55 | `feat/experiment-comparison` | Side-by-side experiment comparison table builder | [#55](https://github.com/Sindhoori14/ModelOps/pull/55) | merged |
+| 56 | `feat/classification-evaluation` | Safe classification metrics computation helper | pending | in_progress |
