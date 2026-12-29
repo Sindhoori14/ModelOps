@@ -90,4 +90,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 85 | `feat/artifact-access-control` | Artifact ownership and trusted flag guard | [#85](https://github.com/Sindhoori14/ModelOps/pull/85) | merged |
 | 86 | `feat/data-retention-management` | Configurable retention cutoff calculation helper | [#86](https://github.com/Sindhoori14/ModelOps/pull/86) | merged |
 | 87 | `perf/database-query-optimization` | Database indexing checklist and query notes | [#87](https://github.com/Sindhoori14/ModelOps/pull/87) | merged |
-| 88 | `perf/background-training-optimization` | Async Celery training task wrapper | pending | in_progress |
+| 88 | `perf/background-training-optimization` | Async Celery training task wrapper | [#88](https://github.com/Sindhoori14/ModelOps/pull/88) | merged |
+| 89 | `test/security-and-load-suite` | Security regression tests (path traversal, CSV injection) | pending | in_progress |
