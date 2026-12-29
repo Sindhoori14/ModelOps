@@ -92,4 +92,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 87 | `perf/database-query-optimization` | Database indexing checklist and query notes | [#87](https://github.com/Sindhoori14/ModelOps/pull/87) | merged |
 | 88 | `perf/background-training-optimization` | Async Celery training task wrapper | [#88](https://github.com/Sindhoori14/ModelOps/pull/88) | merged |
 | 89 | `test/security-and-load-suite` | Security regression tests (path traversal, CSV injection) | [#89](https://github.com/Sindhoori14/ModelOps/pull/89) | merged |
-| 90 | `docs/security-review` | Comprehensive security review document | pending | in_progress |
+| 90 | `docs/security-review` | Comprehensive security review document | [#90](https://github.com/Sindhoori14/ModelOps/pull/90) | merged |
+| 91 | `feat/frontend-responsive-design` | Responsive sidebar shell and routed views | pending | in_progress |
