@@ -38,4 +38,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 33 | `feat/numeric-distribution-analysis` | Numeric histogram and quantile helper | [#33](https://github.com/Sindhoori14/ModelOps/pull/33) | merged |
 | 34 | `feat/categorical-distribution-analysis` | Categorical cardinality and frequency analysis | [#34](https://github.com/Sindhoori14/ModelOps/pull/34) | merged |
 | 35 | `feat/correlation-analysis` | Top correlated feature pair finder | [#35](https://github.com/Sindhoori14/ModelOps/pull/35) | merged |
-| 36 | `feat/outlier-detection` | Z-score and IQR outlier capping helpers | pending | in_progress |
+| 36 | `feat/outlier-detection` | Z-score and IQR outlier capping helpers | [#36](https://github.com/Sindhoori14/ModelOps/pull/36) | merged |
+| 37 | `feat/missing-value-imputation` | Imputation strategy registry and validation | pending | in_progress |
