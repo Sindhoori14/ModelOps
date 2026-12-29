@@ -41,4 +41,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 36 | `feat/outlier-detection` | Z-score and IQR outlier capping helpers | [#36](https://github.com/Sindhoori14/ModelOps/pull/36) | merged |
 | 37 | `feat/missing-value-imputation` | Imputation strategy registry and validation | [#37](https://github.com/Sindhoori14/ModelOps/pull/37) | merged |
 | 38 | `feat/feature-encoding` | Categorical feature encoding options | [#38](https://github.com/Sindhoori14/ModelOps/pull/38) | merged |
-| 39 | `feat/feature-scaling` | Standard and min-max feature scaling helpers | pending | in_progress |
+| 39 | `feat/feature-scaling` | Standard and min-max feature scaling helpers | [#39](https://github.com/Sindhoori14/ModelOps/pull/39) | merged |
+| 40 | `feat/preprocessing-pipeline` | Leakage-free Scikit-learn preprocessing pipeline builder | pending | in_progress |
