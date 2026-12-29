@@ -45,4 +45,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 40 | `feat/preprocessing-pipeline` | Leakage-free Scikit-learn preprocessing pipeline builder | [#40](https://github.com/Sindhoori14/ModelOps/pull/40) | merged |
 | 41 | `feat/training-configuration` | Training configuration validator and algorithm catalog | [#41](https://github.com/Sindhoori14/ModelOps/pull/41) | merged |
 | 42 | `feat/classification-training` | Real classification & regression ML training service + API | [#42](https://github.com/Sindhoori14/ModelOps/pull/42) | merged |
-| 43 | `feat/regression-training` | Regression metric diagnostics helper | pending | in_progress |
+| 43 | `feat/regression-training` | Regression metric diagnostics helper | [#43](https://github.com/Sindhoori14/ModelOps/pull/43) | merged |
+| 44 | `feat/train-test-splitting` | Stratified and deterministic train/test split helper | pending | in_progress |
