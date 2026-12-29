@@ -94,4 +94,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 89 | `test/security-and-load-suite` | Security regression tests (path traversal, CSV injection) | [#89](https://github.com/Sindhoori14/ModelOps/pull/89) | merged |
 | 90 | `docs/security-review` | Comprehensive security review document | [#90](https://github.com/Sindhoori14/ModelOps/pull/90) | merged |
 | 91 | `feat/frontend-responsive-design` | Responsive sidebar shell and routed views | [#91](https://github.com/Sindhoori14/ModelOps/pull/91) | merged |
-| 92 | `feat/frontend-accessibility` | Skip-to-content link and focus styles | pending | in_progress |
+| 92 | `feat/frontend-accessibility` | Skip-to-content link and focus styles | [#92](https://github.com/Sindhoori14/ModelOps/pull/92) | merged |
+| 93 | `test/frontend-component-suite` | Frontend Vitest component tests | pending | in_progress |
