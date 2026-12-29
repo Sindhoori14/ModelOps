@@ -31,4 +31,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 26 | `feat/dataset-search` | Dataset search query sanitizer | [#26](https://github.com/Sindhoori14/ModelOps/pull/26) | merged |
 | 27 | `feat/dataset-filtering` | Dataset filtering and sorting specification | [#27](https://github.com/Sindhoori14/ModelOps/pull/27) | merged |
 | 28 | `feat/dataset-statistics` | Summary statistics formatters for tabular columns | [#28](https://github.com/Sindhoori14/ModelOps/pull/28) | merged |
-| 29 | `feat/missing-value-analysis` | Missing value pattern and completeness analyzer | pending | in_progress |
+| 29 | `feat/missing-value-analysis` | Missing value pattern and completeness analyzer | [#29](https://github.com/Sindhoori14/ModelOps/pull/29) | merged |
+| 30 | `test/dataset-management-suite` | Dataset management integration tests | pending | in_progress |
