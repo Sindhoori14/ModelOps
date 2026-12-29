@@ -70,4 +70,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 65 | `feat/model-comparison` | Registered model comparison helper | [#65](https://github.com/Sindhoori14/ModelOps/pull/65) | merged |
 | 66 | `feat/deployment-management` | Deployment status constants and validation | [#66](https://github.com/Sindhoori14/ModelOps/pull/66) | merged |
 | 67 | `feat/model-loading-service` | Model loader cache invalidation helper | [#67](https://github.com/Sindhoori14/ModelOps/pull/67) | merged |
-| 68 | `feat/prediction-api` | Batch prediction formatting helper | pending | in_progress |
+| 68 | `feat/prediction-api` | Batch prediction formatting helper | [#68](https://github.com/Sindhoori14/ModelOps/pull/68) | merged |
+| 69 | `feat/prediction-validation` | Strict prediction input schema validator | pending | in_progress |
