@@ -1,0 +1,14 @@
+age,income,tenure_months,support_tickets,plan,churn
+25,42000,12,2,basic,0
+45,88000,36,0,pro,0
+31,51000,6,5,basic,1
+52,95000,48,1,enterprise,0
+29,,8,4,basic,1
+38,72000,24,1,pro,0
+24,39000,3,6,basic,1
+41,81000,30,1,pro,0
+36,68000,18,2,pro,0
+27,45000,5,4,basic,1
+49,92000,42,0,enterprise,0
+33,59000,14,3,basic,1
+25,42000,12,2,basic,0

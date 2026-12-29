@@ -1,0 +1,11 @@
+area_sqft,bedrooms,bathrooms,age_years,neighborhood,price
+1200,2,1,15,north,210000
+1800,3,2,10,central,325000
+2400,4,3,5,west,485000
+950,1,1,25,east,165000
+1500,3,2,12,north,265000
+2100,4,2,8,central,410000
+2800,5,4,2,west,590000
+1100,2,1,20,east,190000
+1650,3,2,14,central,295000
+2200,4,3,6,west,455000

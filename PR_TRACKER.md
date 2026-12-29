@@ -23,4 +23,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 18 | `feat/workspace-management` | Organization-scoped workspace management API | [#18](https://github.com/Sindhoori14/ModelOps/pull/18) | merged |
 | 19 | `feat/rbac-permissions` | Role-based access control and org membership checks | [#19](https://github.com/Sindhoori14/ModelOps/pull/19) | merged |
 | 20 | `test/authentication-security-suite` | Auth, refresh rotation, reset, and tenant-isolation tests | pending | in_progress |
-| 21 | `feat/dataset-upload` | CSV upload API and safe local storage backend | pending | in_progress |
+| 21 | `feat/dataset-upload` | CSV upload API and safe local storage backend | [#21](https://github.com/Sindhoori14/ModelOps/pull/21) | merged |
+| 22 | `feat/dataset-validation` | Dataset validation rules and sample datasets | pending | in_progress |
