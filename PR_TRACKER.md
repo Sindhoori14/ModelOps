@@ -50,4 +50,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 45 | `feat/cross-validation` | Cross-validation fold bounds validator | [#45](https://github.com/Sindhoori14/ModelOps/pull/45) | merged |
 | 46 | `feat/hyperparameter-configuration` | Default hyperparameter schemas per algorithm | [#46](https://github.com/Sindhoori14/ModelOps/pull/46) | merged |
 | 47 | `feat/training-job-execution` | Celery worker entrypoint for async training jobs | [#47](https://github.com/Sindhoori14/ModelOps/pull/47) | merged |
-| 48 | `feat/training-status-tracking` | Explicit training status state machine constants | pending | in_progress |
+| 48 | `feat/training-status-tracking` | Explicit training status state machine constants | [#48](https://github.com/Sindhoori14/ModelOps/pull/48) | merged |
+| 49 | `feat/model-serialization` | SHA-256 verified internal model artifact persistence | pending | in_progress |
