@@ -88,4 +88,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 83 | `feat/api-rate-limiting` | Sliding-window API rate limiter middleware | [#83](https://github.com/Sindhoori14/ModelOps/pull/83) | merged |
 | 84 | `fix/tenant-isolation-hardening` | Centralized tenant-scoped query helper | [#84](https://github.com/Sindhoori14/ModelOps/pull/84) | merged |
 | 85 | `feat/artifact-access-control` | Artifact ownership and trusted flag guard | [#85](https://github.com/Sindhoori14/ModelOps/pull/85) | merged |
-| 86 | `feat/data-retention-management` | Configurable retention cutoff calculation helper | pending | in_progress |
+| 86 | `feat/data-retention-management` | Configurable retention cutoff calculation helper | [#86](https://github.com/Sindhoori14/ModelOps/pull/86) | merged |
+| 87 | `perf/database-query-optimization` | Database indexing checklist and query notes | pending | in_progress |
