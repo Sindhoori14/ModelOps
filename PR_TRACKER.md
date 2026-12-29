@@ -21,4 +21,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 16 | `feat/user-profile` | Authenticated user profile GET/PATCH endpoints | [#16](https://github.com/Sindhoori14/ModelOps/pull/16) | merged |
 | 17 | `feat/organization-management` | Organization CRUD, member listing, and invitations | [#17](https://github.com/Sindhoori14/ModelOps/pull/17) | merged |
 | 18 | `feat/workspace-management` | Organization-scoped workspace management API | [#18](https://github.com/Sindhoori14/ModelOps/pull/18) | merged |
-| 19 | `feat/rbac-permissions` | Role-based access control and org membership checks | pending | in_progress |
+| 19 | `feat/rbac-permissions` | Role-based access control and org membership checks | [#19](https://github.com/Sindhoori14/ModelOps/pull/19) | merged |
+| 20 | `test/authentication-security-suite` | Auth, refresh rotation, reset, and tenant-isolation tests | pending | in_progress |
