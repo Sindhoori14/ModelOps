@@ -83,4 +83,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 78 | `feat/model-performance-visualization` | Actual vs predicted Recharts scatter component | [#78](https://github.com/Sindhoori14/ModelOps/pull/78) | merged |
 | 79 | `feat/csv-report-export` | CSV formula-injection safe sanitizer helper | [#79](https://github.com/Sindhoori14/ModelOps/pull/79) | merged |
 | 80 | `test/monitoring-analytics-suite` | Monitoring, PSI/KS drift, alerts, analytics, and export tests | [#80](https://github.com/Sindhoori14/ModelOps/pull/80) | merged |
-| 81 | `feat/immutable-audit-logs` | Immutable audit log recorder and read API | pending | in_progress |
+| 81 | `feat/immutable-audit-logs` | Immutable audit log recorder and read API | [#81](https://github.com/Sindhoori14/ModelOps/pull/81) | merged |
+| 82 | `fix/dataset-upload-security` | Harden filename sanitization and MIME/extension checks | pending | in_progress |
