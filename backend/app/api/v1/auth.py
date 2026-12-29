@@ -9,7 +9,7 @@ from app.core.errors import ConflictError
 from app.core.security import hash_password
 from app.db.session import get_db
 from app.models import Organization, OrganizationMembership, User, Workspace
-from app.schemas.auth import RegisterRequest, UserResponse
+from app.schemas.auth import LoginRequest, RegisterRequest, UserResponse
 
 router = APIRouter(prefix="/auth", tags=["auth"])
 
@@ -51,3 +51,16 @@ def register(payload: RegisterRequest, db: Session = Depends(get_db)) -> User:
     db.commit()
     db.refresh(user)
     return user
+
+
+@router.post("/login")
+def login(payload: "LoginRequest", db: Session = Depends(get_db)) -> dict:
+    from app.core.errors import UnauthorizedError
+    from app.core.security import verify_password
+
+    user = db.query(User).filter(User.email == payload.email.lower()).first()
+    if not user or not verify_password(payload.password, user.hashed_password):
+        raise UnauthorizedError("Invalid email or password")
+    if not user.is_active:
+        raise UnauthorizedError("User account is disabled")
+    return {"user": UserResponse.model_validate(user).model_dump(), "status": "authenticated"}
