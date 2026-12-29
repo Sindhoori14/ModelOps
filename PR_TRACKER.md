@@ -85,4 +85,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 80 | `test/monitoring-analytics-suite` | Monitoring, PSI/KS drift, alerts, analytics, and export tests | [#80](https://github.com/Sindhoori14/ModelOps/pull/80) | merged |
 | 81 | `feat/immutable-audit-logs` | Immutable audit log recorder and read API | [#81](https://github.com/Sindhoori14/ModelOps/pull/81) | merged |
 | 82 | `fix/dataset-upload-security` | Harden filename sanitization and MIME/extension checks | [#82](https://github.com/Sindhoori14/ModelOps/pull/82) | merged |
-| 83 | `feat/api-rate-limiting` | Sliding-window API rate limiter middleware | pending | in_progress |
+| 83 | `feat/api-rate-limiting` | Sliding-window API rate limiter middleware | [#83](https://github.com/Sindhoori14/ModelOps/pull/83) | merged |
+| 84 | `fix/tenant-isolation-hardening` | Centralized tenant-scoped query helper | pending | in_progress |
