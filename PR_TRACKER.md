@@ -79,4 +79,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 74 | `feat/monitoring-history` | Monitoring time-series helper | [#74](https://github.com/Sindhoori14/ModelOps/pull/74) | merged |
 | 75 | `feat/monitoring-alerts` | Configurable alert threshold helper | [#75](https://github.com/Sindhoori14/ModelOps/pull/75) | merged |
 | 76 | `feat/model-monitoring-dashboard` | Reusable KPI card component for dashboards | [#76](https://github.com/Sindhoori14/ModelOps/pull/76) | merged |
-| 77 | `feat/platform-analytics` | Frontend API client module | pending | in_progress |
+| 77 | `feat/platform-analytics` | Frontend API client module | [#77](https://github.com/Sindhoori14/ModelOps/pull/77) | merged |
+| 78 | `feat/model-performance-visualization` | Actual vs predicted Recharts scatter component | pending | in_progress |
