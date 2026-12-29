@@ -1,0 +1,11 @@
+{
+  "project": "ModelOps",
+  "repo": "https://github.com/Sindhoori14/ModelOps",
+  "current_phase": 1,
+  "current_pr_item": 1,
+  "completed_items": [],
+  "prs": [],
+  "blocking_issues": [
+    "Docker is not installed on the local development machine; Docker Compose configs will be authored and documented as unverified locally."
+  ]
+}
