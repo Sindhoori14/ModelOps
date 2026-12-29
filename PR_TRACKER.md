@@ -43,4 +43,5 @@ Tracks every genuine GitHub Pull Request opened and merged for ModelOps.
 | 38 | `feat/feature-encoding` | Categorical feature encoding options | [#38](https://github.com/Sindhoori14/ModelOps/pull/38) | merged |
 | 39 | `feat/feature-scaling` | Standard and min-max feature scaling helpers | [#39](https://github.com/Sindhoori14/ModelOps/pull/39) | merged |
 | 40 | `feat/preprocessing-pipeline` | Leakage-free Scikit-learn preprocessing pipeline builder | [#40](https://github.com/Sindhoori14/ModelOps/pull/40) | merged |
-| 41 | `feat/training-configuration` | Training configuration validator and algorithm catalog | pending | in_progress |
+| 41 | `feat/training-configuration` | Training configuration validator and algorithm catalog | [#41](https://github.com/Sindhoori14/ModelOps/pull/41) | merged |
+| 42 | `feat/classification-training` | Real classification & regression ML training service + API | pending | in_progress |
