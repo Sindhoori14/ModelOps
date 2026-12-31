@@ -1,6 +1,10 @@
 """Tests for structured Model Card generation and Markdown export."""
 
-from app.services.model_card import build_model_card, render_model_card_markdown
+from app.services.model_card import (
+    build_model_card,
+    render_model_card_markdown,
+    summarize_readiness_badge,
+)
 
 
 def test_build_model_card_production_ready_when_complete():
@@ -55,3 +59,4 @@ def test_render_model_card_markdown_escapes_table_pipes():
     assert "Risk\\|Model V1" in md
     assert "| accuracy | `0.88` |" in md
     assert "## Readiness Checklist" in md
+    assert summarize_readiness_badge(card).startswith("NOT READY (")

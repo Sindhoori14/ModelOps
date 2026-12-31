@@ -247,3 +247,12 @@ def render_model_card_markdown(card: dict[str, Any]) -> str:
         lines.append(f"- {item}")
 
     return "\n".join(lines) + "\n"
+
+
+def summarize_readiness_badge(card: dict[str, Any]) -> str:
+    """Return a concise readiness badge string such as 'READY (4/4)' or 'NOT READY (2/4)'."""
+    checks = card.get("readiness", {}).get("checks", [])
+    total = len(checks)
+    passed = sum(1 for c in checks if c.get("passed"))
+    label = "READY" if total > 0 and passed == total else "NOT READY"
+    return f"{label} ({passed}/{total})"
