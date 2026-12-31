@@ -195,3 +195,17 @@ def validate_feature_batch(
         "pass_rate": round((total - invalid_count) / max(total, 1), 4) if total else 1.0,
         "results": results,
     }
+
+
+def summarize_feature_contract(feature_schema: dict[str, Any]) -> dict[str, Any]:
+    """Return a summary of feature count, required features, and type breakdown."""
+    required = sorted(name for name, spec in feature_schema.items() if spec.get("required", True))
+    types: dict[str, int] = {}
+    for spec in feature_schema.values():
+        ftype = str(spec.get("type", "unknown"))
+        types[ftype] = types.get(ftype, 0) + 1
+    return {
+        "total_features": len(feature_schema),
+        "required_features": required,
+        "type_counts": types,
+    }

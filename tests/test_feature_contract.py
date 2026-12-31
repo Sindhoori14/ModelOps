@@ -1,6 +1,10 @@
 """Tests for inference payload and batch feature-contract validation."""
 
-from app.services.feature_contract import validate_feature_batch, validate_feature_payload
+from app.services.feature_contract import (
+    summarize_feature_contract,
+    validate_feature_batch,
+    validate_feature_payload,
+)
 
 
 SCHEMA = {
@@ -63,3 +67,14 @@ def test_validate_feature_batch_aggregates_invalid_indices():
     assert batch["invalid_records"] == 1
     assert batch["invalid_indices"] == [1]
     assert batch["pass_rate"] == 0.5
+
+
+def test_summarize_feature_contract():
+    schema = {
+        "age": {"type": "numeric", "required": True},
+        "city": {"type": "categorical", "required": False},
+    }
+    summary = summarize_feature_contract(schema)
+    assert summary["total_features"] == 2
+    assert summary["required_features"] == ["age"]
+    assert summary["type_counts"] == {"numeric": 1, "categorical": 1}
