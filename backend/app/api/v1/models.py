@@ -1,6 +1,7 @@
 """Model registry, versioning, lineage, stage transitions, and model comparison endpoints."""
 
 from fastapi import APIRouter, Depends, Query, status
+from fastapi.responses import PlainTextResponse
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
@@ -8,6 +9,7 @@ from app.api.deps import get_current_org_id, get_current_user, require_roles
 from app.core.errors import ConflictError, ModelOpsError, NotFoundError
 from app.db.session import get_db
 from app.models import Experiment, ModelArtifact, ModelVersion, RegisteredModel, User
+from app.services.model_card import build_model_card, render_model_card_markdown
 
 router = APIRouter(prefix="/models", tags=["model-registry"])
 
@@ -234,3 +236,41 @@ def get_model_lineage(
         "artifact_id": mv.artifact_id,
         "stage": mv.stage,
     }
+
+
+@router.get("/{model_id}/versions/{version_id}/model-card")
+def get_model_card(
+    model_id: str,
+    version_id: str,
+    output_format: str = Query(default="json", alias="format", pattern="^(json|markdown)$"),
+    org_id: str = Depends(get_current_org_id),
+    db: Session = Depends(get_db),
+):
+    """Generate a structured Model Card (JSON or Markdown) for a model version."""
+    m = db.query(RegisteredModel).filter(RegisteredModel.id == model_id, RegisteredModel.organization_id == org_id).first()
+    if not m:
+        raise NotFoundError("RegisteredModel", model_id)
+    mv = db.query(ModelVersion).filter(ModelVersion.id == version_id, ModelVersion.registered_model_id == m.id).first()
+    if not mv:
+        raise NotFoundError("ModelVersion", version_id)
+    card = build_model_card(
+        model_id=m.id,
+        model_name=m.name,
+        task_type=m.task_type,
+        version_id=mv.id,
+        version_number=mv.version_number,
+        stage=mv.stage,
+        status=mv.status,
+        description=m.description,
+        notes=mv.notes,
+        experiment_id=mv.experiment_id,
+        dataset_version_id=mv.dataset_version_id,
+        artifact_id=mv.artifact_id,
+        metrics_snapshot=mv.metrics_snapshot,
+        feature_schema=mv.feature_schema,
+        reference_stats=mv.reference_stats,
+        created_at=mv.created_at.isoformat(),
+    )
+    if output_format == "markdown":
+        return PlainTextResponse(render_model_card_markdown(card), media_type="text/markdown")
+    return card

@@ -23,7 +23,9 @@ from app.models import (
     RegisteredModel,
     User,
 )
+from app.services.csv_safety import sanitize_csv_cell
 from app.services.drift import classify_psi, compute_ks_drift, compute_psi
+from app.services.slo_evaluator import evaluate_deployment_slo
 
 router = APIRouter(prefix="/monitoring", tags=["monitoring"])
 
@@ -99,6 +101,39 @@ def deployment_metrics(
         "avg_latency_ms": round(float(np.mean(latencies)), 3) if latencies else 0.0,
         "p95_latency_ms": round(float(np.percentile(latencies, 95)), 3) if latencies else 0.0,
     }
+
+
+@router.get("/deployments/{deployment_id}/slo")
+def deployment_slo_status(
+    deployment_id: str,
+    org_id: str = Depends(get_current_org_id),
+    db: Session = Depends(get_db),
+) -> dict:
+    """Evaluate deployment latency, error-rate, and drift SLO compliance."""
+    dep = db.query(Deployment).filter(Deployment.id == deployment_id, Deployment.organization_id == org_id).first()
+    if not dep:
+        raise NotFoundError("Deployment", deployment_id)
+    logs = (
+        db.query(PredictionLog)
+        .filter(PredictionLog.deployment_id == dep.id)
+        .order_by(PredictionLog.created_at.desc())
+        .limit(1000)
+        .all()
+    )
+    latencies = [l.latency_ms for l in logs]
+    errors = sum(1 for l in logs if l.is_error)
+    latest_psi = (
+        db.query(MonitoringMetric)
+        .filter(MonitoringMetric.deployment_id == dep.id, MonitoringMetric.metric_name == "psi")
+        .order_by(MonitoringMetric.created_at.desc())
+        .first()
+    )
+    evaluation = evaluate_deployment_slo(
+        latencies,
+        errors,
+        max_observed_psi=float(latest_psi.metric_value) if latest_psi else None,
+    )
+    return {"deployment_id": dep.id, **evaluation}
 
 
 @router.post("/deployments/{deployment_id}/drift-check")
@@ -254,14 +289,14 @@ def export_experiments_csv(
     writer.writerow(["id", "name", "task_type", "algorithm", "status", "duration_seconds", "created_at", "metrics"])
     for e in exps:
         writer.writerow([
-            e.id,
-            e.name,
-            e.task_type,
-            e.algorithm,
-            e.status,
-            e.duration_seconds,
-            e.created_at.isoformat(),
-            str({m.key: m.value for m in e.metrics}),
+            sanitize_csv_cell(e.id),
+            sanitize_csv_cell(e.name),
+            sanitize_csv_cell(e.task_type),
+            sanitize_csv_cell(e.algorithm),
+            sanitize_csv_cell(e.status),
+            sanitize_csv_cell(e.duration_seconds),
+            sanitize_csv_cell(e.created_at.isoformat()),
+            sanitize_csv_cell(str({m.key: m.value for m in e.metrics})),
         ])
     buf.seek(0)
     return StreamingResponse(
