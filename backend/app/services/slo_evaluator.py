@@ -164,3 +164,23 @@ def evaluate_deployment_slo(
         "recommendations": recommendations,
         "error_budget_remaining_pct": budget_remaining,
     }
+
+
+def compute_error_burn_rate(error_rate: float, max_error_rate: float = 0.02) -> dict[str, object]:
+    """Compute SLO error-budget burn rate and alert severity."""
+    if max_error_rate <= 0:
+        burn_rate = 0.0 if error_rate == 0 else float("inf")
+    else:
+        burn_rate = round(max(0.0, error_rate) / max_error_rate, 3)
+
+    if burn_rate >= 2.0:
+        severity = "critical"
+    elif burn_rate >= 1.0:
+        severity = "elevated"
+    else:
+        severity = "normal"
+
+    return {
+        "burn_rate": burn_rate,
+        "severity": severity,
+    }
