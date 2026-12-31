@@ -39,3 +39,16 @@ def compute_ks_drift(reference_sample: list[float], current_values: list[float])
         "p_value": round(float(p_val), 6),
         "drifted": bool(p_val < 0.05),
     }
+
+
+def summarize_feature_drift(feature_psi: dict[str, float]) -> dict[str, object]:
+    """Summarize PSI drift across multiple features."""
+    if not feature_psi:
+        return {"overall_status": "stable", "max_psi": 0.0, "drifted_features": []}
+    drifted = [name for name, psi in feature_psi.items() if psi >= 0.10]
+    max_psi = max(feature_psi.values())
+    return {
+        "overall_status": classify_psi(max_psi),
+        "max_psi": round(float(max_psi), 6),
+        "drifted_features": sorted(drifted),
+    }
