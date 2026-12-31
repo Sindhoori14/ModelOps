@@ -18,7 +18,10 @@ def test_health_and_readiness(client: TestClient) -> None:
 
     ready = client.get("/api/v1/ready")
     assert ready.status_code == 200
-    assert ready.json()["status"] == "ready"
+    ready_data = ready.json()
+    assert ready_data["status"] == "ready"
+    assert isinstance(ready_data["uptime_seconds"], (int, float))
+    assert "timestamp" in ready_data
 
 
 def test_request_id_propagation(client: TestClient) -> None:
