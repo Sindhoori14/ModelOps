@@ -1,6 +1,10 @@
 """Tests for deployment SLO evaluation and health grading."""
 
-from app.services.slo_evaluator import SLOThresholds, evaluate_deployment_slo
+from app.services.slo_evaluator import (
+    SLOThresholds,
+    compute_error_burn_rate,
+    evaluate_deployment_slo,
+)
 
 
 def test_insufficient_data_when_below_min_samples():
@@ -37,3 +41,9 @@ def test_critical_deployment_on_high_error_rate_and_significant_drift():
     assert "error_rate" in metrics
     assert "max_observed_psi" in metrics
     assert res["error_budget_remaining_pct"] == 0.0
+
+
+def test_compute_error_burn_rate():
+    assert compute_error_burn_rate(0.01, 0.02) == {"burn_rate": 0.5, "severity": "normal"}
+    assert compute_error_burn_rate(0.02, 0.02) == {"burn_rate": 1.0, "severity": "elevated"}
+    assert compute_error_burn_rate(0.05, 0.02) == {"burn_rate": 2.5, "severity": "critical"}
